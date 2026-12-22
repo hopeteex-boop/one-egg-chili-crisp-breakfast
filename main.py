@@ -26,7 +26,7 @@ def validate(line: str) -> None:
 
     # On topic: one plain egg, one smart addition, quick breakfast.
     assert "one plain egg" in line, "name the one plain egg"
-    assert "chili crisp" in line, "name the single addition"
+    assert "a spoonful of chili crisp" in line, "one spoonful, one addition"
     assert "two minutes" in line, "keep it quick"
     assert "Breakfast" in line, "name the breakfast"
 
